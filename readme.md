@@ -26,6 +26,6 @@ I write code, build things, and occasionally argue with my compiler.
 
 ## 📊 GitHub Statistics
 
-<p align="center">   <img src="https://github-stats-extended.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="180" />   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="180" /> </p>
+<p align="center">   <img src="https://github-stats-extended.vercel.app/api?username=mohsenemx&show_icons=true&theme=tokyonight&hide_border=true" height="180" />   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mohsenemx&layout=compact&theme=tokyonight&hide_border=true" height="180" /> </p>
 
-<p align="center">   <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" /> </p>
+<p align="center">   <img src="https://streak-stats.demolab.com?user=mohsenemx&theme=tokyonight&hide_border=true" /> </p>

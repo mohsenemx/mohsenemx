@@ -21,4 +21,4 @@ I'm studying Software Engineering at **Mazandaran National University of Skills*
 
 ### ✨ Learning:
 
-![Learing](https://skillicons.dev/icons?i=flutter&theme=dark)
+![Learing](https://skillicons.dev/icons?i=flutter,bun,cpp&theme=dark)
